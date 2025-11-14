@@ -1,6 +1,0 @@
-
-Clinically relevant interpretation:
-Analysis of differentially expressed genes in colorectal adenoma versus normal mucosa
-identified key pathways involved in cell cycle regulation, DNA repair, and Wnt signaling,
-which are known to contribute to colorectal tumorigenesis. These findings suggest potential
-targets for early detection or therapeutic intervention in colorectal cancer.

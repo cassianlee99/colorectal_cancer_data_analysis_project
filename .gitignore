@@ -1,0 +1,7 @@
+# Ignore raw data and results
+data/raw/
+data/results/
+
+# Ignore Python cache files
+*.pyc
+__pycache__/

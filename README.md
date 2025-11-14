@@ -4,6 +4,8 @@ Project Overview
 
 * This project demonstrates a complete cancer genomics bioinformatics workflow using publicly available colorectal adenoma and normal mucosa transcriptomics data (GEO: GSE8671).
 
+Note: The data/raw/ folder containing the original GEO dataset is excluded from GitHub due to file size. It can be downloaded directly from GSE8671
+
 The pipeline includes:
 
 * Data loading \& quality control
